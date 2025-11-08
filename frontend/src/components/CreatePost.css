@@ -1,0 +1,48 @@
+.create-post {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.create-post form {
+  display: flex;
+  flex-direction: column;
+}
+
+.create-post textarea {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.create-post textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.create-post button {
+  padding: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.create-post button:hover:not(:disabled) {
+  background: #5568d3;
+}
+
+.create-post button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

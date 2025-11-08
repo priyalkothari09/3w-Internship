@@ -1,0 +1,132 @@
+.post {
+  background: rgba(134, 112, 212, 0.811);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.post-header h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #0b0a0a;
+}
+
+.post-time {
+  font-size: 12px;
+  color: #121010;
+}
+
+.post-caption {
+  margin: 15px 0;
+  color: #0b0a0a;
+  line-height: 2.0;
+  font-size: large;
+}
+
+.post-stats {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  margin: 15px 0;
+  font-size: 18px;
+  color: #666;
+}
+
+.post-actions {
+  color: #ec5959;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 10px;
+  background: #cc3131;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.action-btn:hover {
+  background: #e4e6eb;
+}
+
+.action-btn.liked {
+  color: #ff4757;
+}
+
+.comments-section {
+  
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.comment-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.comment-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.comment-form input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.comment-form button {
+  padding: 10px 20px;
+  background: #ca2929;
+  color: rgb(191, 191, 225);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.comment-form button:hover {
+  background: #5568d3;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comment {
+  background: rgb(227, 247, 74);
+  padding: 10px 15px;
+  border-radius: 18px;
+}
+
+.comment strong {
+  font-size: 14px;
+  color: #333;
+}
+
+.comment p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  color: #555;
+}
